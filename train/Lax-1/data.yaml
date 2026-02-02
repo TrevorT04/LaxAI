@@ -1,0 +1,13 @@
+names:
+- player
+- referee
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: lax-doe94
+  url: https://universe.roboflow.com/learning-kqych/lax-doe94/dataset/1
+  version: 1
+  workspace: learning-kqych
+test: ../test/images
+train: Lax-1/train/images
+val: Lax-1/valid/images
